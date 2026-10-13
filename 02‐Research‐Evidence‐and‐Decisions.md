@@ -136,19 +136,3 @@
 | **D5** | Preview nhanh kết quả | Hợp lý về UX nhưng chưa có khảo sát so sánh dạng preview | Side-Drawer có thực sự tốt hơn thumbnail/detail screen? | **TEST UX** — không khóa MVP vào Side-Drawer |
 | **D6** | Export Docs/Notion, đồng bộ | 4/10 quan tâm, 6/10 chỉ dùng trên điện thoại | Tần suất dùng laptop và nhu cầu sync hai chiều | **INVESTIGATE** — thử export thủ công, defer sync backend |
 | **D7** | Không phát triển hóa đơn/CCCD, ký tên, dịch thuật | Ngoài bài toán đang nghiên cứu | Không cần test trong MVP | **OUT OF SCOPE** |
-
-### Điều chỉnh đề xuất cho MVP
-
-1. **Core end-to-end:** Import từ Gallery **hoặc** chụp mới → lưu theo môn/buổi → duyệt danh sách → OCR text (khi phù hợp) → tìm kiếm → mở đúng ảnh.
-2. **Tổ chức tài liệu:** Bắt đầu bằng manual subject tagging đơn giản; auto-group/auto-classify là giả thuyết nâng cấp, không phải tính năng đã triển khai.
-3. **Preview:** Ưu tiên thiết kế đơn giản, đo usability rồi mới quyết định Side-Drawer.
-4. **Chất lượng nhận dạng:** Nêu rõ giới hạn OCR với code, công thức, chữ viết tay.
-5. **Post-MVP:** Smart Session Clustering, gợi ý môn học, export và đồng bộ đa thiết bị phải có validation trước khi cam kết.
-6. **Success metrics:** Median time-to-find, task completion, số thao tác, OCR accuracy phân nhóm và lỗi tìm sai/bỏ sót.
-
-### Evidence traceability
-
-- **Observation:** Số liệu hoặc phản hồi thực sự có trong file nguồn.
-- **Interpretation:** Cách giải thích dựa trên observation, có thể sai.
-- **Hypothesis:** Điều cần kiểm chứng bằng prototype, benchmark hoặc phỏng vấn.
-- **Decision:** Lựa chọn triển khai có xét đến evidence, năng lực nhóm và thời hạn.
