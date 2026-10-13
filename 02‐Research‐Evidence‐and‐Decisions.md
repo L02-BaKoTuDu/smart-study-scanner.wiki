@@ -1,6 +1,6 @@
-# 02 — Research Evidence and Decisions (Revised)
+# 02 — Research Evidence and Decisions
 
-> Trang này bao gồm **Mục 3–7** của Assignment 1. Cập nhật ngày 13/10/2026.
+> Trang này bao gồm **Mục 3–7** của Assignment 1. 
 >
 > **Nguồn dữ liệu:** `Khảo sát Nhu cầu & Trải nghiệm Tìm kiếm Tài liệu Bài giảng — Smart Study Scanner (Câu trả lời).xlsx`. Có **12 phản hồi tổng cộng**, trong đó **10 người trả lời các câu hỏi chính**. Các tỷ lệ phải ghi mẫu số tương ứng; các nhận định về tác động của sản phẩm chỉ là giả thuyết cho đến khi được kiểm chứng bằng user testing.
 
